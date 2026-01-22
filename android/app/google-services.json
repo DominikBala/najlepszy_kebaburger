@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "884629344743",
+    "project_id": "kebaburger-busko",
+    "storage_bucket": "kebaburger-busko.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:884629344743:android:f813fa23ea6f191e506d42",
+        "android_client_info": {
+          "package_name": "com.dominikbala.najlepszy_kebaburger"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyAb6u8Itykddn0wj-eyfYv47KmAmu8tJ4c"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

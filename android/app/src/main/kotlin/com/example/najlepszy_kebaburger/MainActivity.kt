@@ -1,4 +1,4 @@
-package com.example.najlepszy_kebaburger
+package com.dominikbala.najlepszy_kebaburger
 
 import io.flutter.embedding.android.FlutterActivity
 
