@@ -11,6 +11,7 @@ class AddOpinionPageContent extends StatefulWidget {
 class _AddOpinionPageContentState extends State<AddOpinionPageContent> {
   var restaurantName = '';
   var burgerName = '';
+  var rating = 3.0;
 
   @override
   Widget build(BuildContext context) {
@@ -27,19 +28,31 @@ class _AddOpinionPageContentState extends State<AddOpinionPageContent> {
             },
           ),
           TextField(
-            decoration: InputDecoration(hintText: 'Podaj nazwe pizzy'),
+            decoration: InputDecoration(hintText: 'Podaj nazwe burgera/kebaba'),
             onChanged: (newValue) {
               setState(() {
                 burgerName = newValue;
               });
             },
           ),
+          Slider(
+            value: rating,
+            onChanged: (newValue) {
+              setState(() {
+                rating = newValue;
+              });
+            },
+            min: 1.0,
+            max: 5.0,
+            divisions: 4,
+            label: rating.toString(),
+          ),
           ElevatedButton(
             onPressed: () {
               FirebaseFirestore.instance.collection('restaurants').add({
                 'name': restaurantName,
                 'burger': burgerName,
-                'rating': 3.0,
+                'rating': rating,
               });
             },
             child: Text('Dodaj'),
