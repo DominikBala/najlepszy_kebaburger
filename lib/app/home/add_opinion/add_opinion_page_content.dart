@@ -44,7 +44,7 @@ class _AddOpinionPageContentState extends State<AddOpinionPageContent> {
             },
             min: 1.0,
             max: 5.0,
-            divisions: 4,
+            divisions: 8,
             label: rating.toString(),
           ),
           ElevatedButton(

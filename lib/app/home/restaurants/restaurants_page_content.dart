@@ -7,7 +7,10 @@ class RestaurantsPageContent extends StatelessWidget {
   @override
   Widget build(BuildContext context) {
     return StreamBuilder(
-      stream: FirebaseFirestore.instance.collection('restaurants').snapshots(),
+      stream: FirebaseFirestore.instance
+          .collection('restaurants')
+          .orderBy('rating', descending: true)
+          .snapshots(),
       builder: (context, asyncSnapshot) {
         if (asyncSnapshot.hasError) {
           return Center(child: Text('Something went wrong'));
